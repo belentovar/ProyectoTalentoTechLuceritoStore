@@ -1,3 +1,4 @@
+/*------------- ------------index.html------------ --------------*/
 *{
     box-sizing: border-box;
     margin: 0;
@@ -116,10 +117,6 @@ nav li:hover{
 .txtBuscar ::placeholder{
     font-size: 0.9vw;
     padding-left: 0.5vw;
-    
-}
-
-.txtBuscar{
     
 }
 
@@ -371,12 +368,26 @@ input,textarea{
 }
 
 
-/*------------- bootstrap - para carrusel --------------*/
+/*------------- ------- Bijouterie.html ------------ --------------*/
 
+.productos-bijouterie{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 4vw;
+    margin-right: 1.5vw;
+    margin-left: 1.5vw;
+    margin-bottom: 4vw;
+    
+}
 
+.paginacion-bijouterie{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 95%; 
+}
 
-/*------------- --------------------------- --------------*/
-
+/*------------- INDEX.HTML --------------*/
 /*----media header---*/
 @media (max-width: 1520px) {
     nav {
